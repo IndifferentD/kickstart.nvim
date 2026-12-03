@@ -28,6 +28,7 @@ return {
       formatters_by_ft = {
         go = { 'goimports' },
         javascript = { 'prettierd', 'prettier' },
+        json = { 'jq' },
         python = { 'ruff_fix', 'ruff_format' },
         lua = { 'stylua' },
         sql = { 'pg_format' },
