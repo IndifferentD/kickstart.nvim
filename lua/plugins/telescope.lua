@@ -15,6 +15,8 @@ return {
       { 'nvim-tree/nvim-web-devicons', enabled = vim.g.have_nerd_font },
     },
     config = function()
+      local actions = require 'telescope.actions'
+
       vim.api.nvim_set_hl(0, 'TelescopeMatching', { fg = '#f6c177', bold = true })
       vim.api.nvim_set_hl(0, 'TelescopeSelection', { bg = '#2a2837' })
       vim.api.nvim_set_hl(0, 'TelescopeSelectionCaret', { fg = '#9ccfd8', bg = '#2a2837' })
@@ -22,6 +24,10 @@ return {
 
       require('telescope').setup {
         defaults = {
+          mappings = {
+            i = { ['<CR>'] = actions.select_default + actions.center },
+            n = { ['<CR>'] = actions.select_default + actions.center },
+          },
           layout_strategy = 'vertical',
           layout_config = {
             height = 0.85,
