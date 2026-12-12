@@ -153,6 +153,10 @@ return {
         input = {
           enabled = true,
         },
+        picker = {
+          enabled = true,
+          ui_select = true,
+        },
         notifier = {
           enabled = true,
           width = {
