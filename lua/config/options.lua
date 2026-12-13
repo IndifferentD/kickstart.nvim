@@ -5,6 +5,10 @@ vim.opt.termguicolors = true
 vim.opt.mouse = 'a'
 vim.opt.showmode = false
 
+if vim.env.TMUX then
+  vim.g.clipboard = 'tmux'
+end
+
 vim.schedule(function()
   vim.opt.clipboard = 'unnamedplus'
 end)
